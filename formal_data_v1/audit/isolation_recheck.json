@@ -1,0 +1,9 @@
+{
+  "samples_checked": 950,
+  "normalization": "Remove project root and generated basename, map extensions, discard opaque content IDs, sort file/directory lists, canonicalize metadata, ignore constant schema.",
+  "cross_split_normalized_request_and_environment_matches": 0,
+  "cross_split_normalized_request_matches": 0,
+  "distinct_normalized_images": 177,
+  "distinct_normalized_requests": 79,
+  "note": "Distinct task families and semantic template clusters are assigned before generation. Similar high-level copy/move and clarification mechanisms intentionally remain in all splits; no claim of natural-language corpus decontamination."
+}

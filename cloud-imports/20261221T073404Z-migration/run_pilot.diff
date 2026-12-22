@@ -1,0 +1,29 @@
+--- run_pilot.py	2026-12-20 16:27:01.219585038 +0000
++++ cloud-imports/20261221T073404Z-migration/code/run_pilot.py	2026-12-21 07:33:30.534661350 +0000
+@@ -87,6 +87,7 @@
+     parser.add_argument("--seed", type=int, default=42)
+     parser.add_argument("--model-root", type=Path, default=ROOT / "models")
+     parser.add_argument("--threads", type=int, default=4, help="CPU threads for offline inference")
++    parser.add_argument("--device", choices=["cpu","cuda"], default="cpu", help="Device for offline inference")
+     args = parser.parse_args()
+ 
+     inputs = read_jsonl(INPUTS)
+@@ -126,7 +127,8 @@
+         "seed": args.seed,
+         "decode": DECODE if args.mode in ("api", "local") else None,
+         "api_url": API_URL if args.mode == "api" else None,
+-        "local_device": "cpu" if args.mode == "local" else None,
++        "local_device": args.device if args.mode == "local" else None,
++        "local_dtype": "float32" if args.mode == "local" else None,
+         "local_model_root": str(args.model_root) if args.mode == "local" else None,
+         "cpu_threads": args.threads if args.mode == "local" else None,
+         "system_prompts": {v: VARIANTS[v] for v in variants} if args.mode in ("api", "local") else None,
+@@ -139,7 +141,7 @@
+         for model, variant in combinations:
+             if args.mode == "local" and (local_model is None or local_model.name != model):
+                 local_model = None
+-                local_model = LocalModel(model, args.model_root, args.threads)
++                local_model = LocalModel(model, args.model_root, args.threads, device=args.device)
+             for sample in shuffled:
+                 if args.mode == "rule":
+                     start = time.monotonic()

@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.env
+models/
+results/
+
+cat >> .gitignore <<'EOF'
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Large or generated artifacts
+models/
+results/
+data/
+EOF

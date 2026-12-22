@@ -1,0 +1,24 @@
+{
+  "reviewer": "Codex self-review (not independent human annotation)",
+  "reviewed_samples": 310,
+  "reviewed_by_set": {
+    "train_standard": 80,
+    "train_paired": 80,
+    "validation_shared": 50,
+    "test_shared": 100
+  },
+  "wording_fixed_samples": 40,
+  "all_instance_semantic_equivalence_v2_v3_checked": 950,
+  "correct_source_position_counts": {
+    "train_standard_position_2": 11,
+    "train_standard_position_1": 9,
+    "train_paired_position_2": 13,
+    "train_paired_position_1": 7,
+    "validation_position_2": 2,
+    "validation_position_1": 3,
+    "test_position_1": 4,
+    "test_position_2": 1
+  },
+  "training_message_contract_checked": 800,
+  "evaluation_label_separation_checked": 150
+}

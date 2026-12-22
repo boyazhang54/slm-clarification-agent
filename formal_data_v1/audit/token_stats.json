@@ -1,0 +1,26 @@
+{
+  "train_standard": {
+    "samples": 400,
+    "total_tokens": 235079,
+    "assistant_tokens": 15580,
+    "average_tokens": 587.7,
+    "max_tokens": 692,
+    "min_tokens": 531,
+    "assistant_average_tokens": 38.95,
+    "assistant_max_tokens": 53
+  },
+  "train_paired": {
+    "samples": 400,
+    "total_tokens": 234817,
+    "assistant_tokens": 15544,
+    "average_tokens": 587.04,
+    "max_tokens": 698,
+    "min_tokens": 533,
+    "assistant_average_tokens": 38.86,
+    "assistant_max_tokens": 53
+  },
+  "difference": {
+    "total_tokens_absolute": 262,
+    "assistant_tokens_absolute": 36
+  }
+}

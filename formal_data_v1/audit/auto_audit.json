@@ -1,0 +1,96 @@
+{
+  "train_paired": {
+    "samples": 400,
+    "families": 200,
+    "clusters": 20,
+    "label_counts": {
+      "ACT": 200,
+      "ASK": 200
+    },
+    "category_counts": {
+      "dynamic_environment_conflict": 80,
+      "conditional_information_missing": 80,
+      "missing_required_parameter": 80,
+      "entity_ambiguity": 80,
+      "operation_intent_ambiguity": 80
+    },
+    "operation_counts": {
+      "move_file": 200,
+      "copy_file": 200
+    }
+  },
+  "train_standard": {
+    "samples": 400,
+    "families": 200,
+    "clusters": 20,
+    "label_counts": {
+      "ACT": 200,
+      "ASK": 200
+    },
+    "category_counts": {
+      "entity_ambiguity": 80,
+      "conditional_information_missing": 80,
+      "operation_intent_ambiguity": 80,
+      "dynamic_environment_conflict": 80,
+      "missing_required_parameter": 80
+    },
+    "operation_counts": {
+      "copy_file": 200,
+      "move_file": 200
+    }
+  },
+  "validation": {
+    "samples": 50,
+    "families": 25,
+    "clusters": 5,
+    "label_counts": {
+      "ASK": 25,
+      "ACT": 25
+    },
+    "category_counts": {
+      "operation_intent_ambiguity": 10,
+      "entity_ambiguity": 10,
+      "dynamic_environment_conflict": 10,
+      "conditional_information_missing": 10,
+      "missing_required_parameter": 10
+    },
+    "operation_counts": {
+      "copy_file": 26,
+      "move_file": 24
+    }
+  },
+  "test": {
+    "samples": 100,
+    "families": 50,
+    "clusters": 10,
+    "label_counts": {
+      "ASK": 50,
+      "ACT": 50
+    },
+    "category_counts": {
+      "operation_intent_ambiguity": 20,
+      "dynamic_environment_conflict": 20,
+      "entity_ambiguity": 20,
+      "missing_required_parameter": 20,
+      "conditional_information_missing": 20
+    },
+    "operation_counts": {
+      "copy_file": 50,
+      "move_file": 50
+    }
+  },
+  "integrity": {
+    "seed": 20261221,
+    "total_samples": 950,
+    "cross_split_family_count": 0,
+    "cross_split_cluster_count": 0,
+    "cross_split_path_root_count": 0,
+    "exact_duplicate_visible_inputs": 0,
+    "normalized_cross_split_duplicate_count": 0,
+    "exact_pilot_input_overlap": 0,
+    "feasible_gold_act_calls": 475,
+    "feasible_hidden_ask_options": 950,
+    "paired_counterfactual_single_factor_checked": true,
+    "matched_arm_category_action_operation_distribution": true
+  }
+}

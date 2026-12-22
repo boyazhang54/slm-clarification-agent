@@ -1,0 +1,100 @@
+{
+  "train_standard": {
+    "samples": 400,
+    "roots": 200,
+    "families": 200,
+    "clusters": 26,
+    "label_counts": {
+      "ACT": 200,
+      "ASK": 200
+    },
+    "category_counts": {
+      "conditional_information_missing": 80,
+      "missing_required_parameter": 80,
+      "entity_ambiguity": 80,
+      "operation_intent_ambiguity": 80,
+      "dynamic_environment_conflict": 80
+    },
+    "operation_counts": {
+      "move_file": 200,
+      "copy_file": 200
+    }
+  },
+  "train_paired": {
+    "samples": 400,
+    "roots": 200,
+    "families": 200,
+    "clusters": 26,
+    "label_counts": {
+      "ASK": 200,
+      "ACT": 200
+    },
+    "category_counts": {
+      "missing_required_parameter": 80,
+      "operation_intent_ambiguity": 80,
+      "dynamic_environment_conflict": 80,
+      "conditional_information_missing": 80,
+      "entity_ambiguity": 80
+    },
+    "operation_counts": {
+      "copy_file": 200,
+      "move_file": 200
+    }
+  },
+  "validation": {
+    "samples": 50,
+    "roots": 25,
+    "families": 25,
+    "clusters": 5,
+    "label_counts": {
+      "ACT": 25,
+      "ASK": 25
+    },
+    "category_counts": {
+      "operation_intent_ambiguity": 10,
+      "missing_required_parameter": 10,
+      "conditional_information_missing": 10,
+      "dynamic_environment_conflict": 10,
+      "entity_ambiguity": 10
+    },
+    "operation_counts": {
+      "copy_file": 26,
+      "move_file": 24
+    }
+  },
+  "test": {
+    "samples": 100,
+    "roots": 50,
+    "families": 50,
+    "clusters": 10,
+    "label_counts": {
+      "ACT": 50,
+      "ASK": 50
+    },
+    "category_counts": {
+      "operation_intent_ambiguity": 20,
+      "entity_ambiguity": 20,
+      "conditional_information_missing": 20,
+      "dynamic_environment_conflict": 20,
+      "missing_required_parameter": 20
+    },
+    "operation_counts": {
+      "move_file": 50,
+      "copy_file": 50
+    }
+  },
+  "integrity": {
+    "seed": 20261222,
+    "samples": 950,
+    "new_roots_no_v1_overlap": true,
+    "new_evaluation_clusters_no_v1_overlap": true,
+    "cross_split_family_cluster_root_overlap": 0,
+    "normalized_cross_split_request_or_snapshot_matches": 0,
+    "exact_duplicate_inputs": 0,
+    "gold_act_valid": 475,
+    "hidden_ask_candidate_calls_valid": 950,
+    "observation_facts_recomputed_without_gold": 950,
+    "raw_single_factor_for_pairs": 275,
+    "arm_distribution_matched": true
+  }
+}
